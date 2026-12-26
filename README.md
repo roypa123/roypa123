@@ -281,7 +281,7 @@ ________________________________________
 
 ## About Me
 
-I'm a passionate Flutter developer with experience building cross-platform mobile applications. I enjoy creating intuitive and visually appealing user interfaces using Flutter's rich set of widgets.
+I'm a passionate Flutter and React developer with experience building cross-platform mobile and modern web applications. I enjoy creating intuitive, responsive, and visually appealing user interfaces using Flutter and React, focusing on clean code, seamless functionality, and exceptional user experiences.
 
 ## Contact
 
