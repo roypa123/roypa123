@@ -111,7 +111,7 @@ Important Packeges used
 
 ##  My Projects
 
-### Nexlytics
+<!-- ### Nexlytics
 
 Nexlytics is a self-hosted, privacy-conscious web analytics platform — a lighter, more transparent alternative to Google Analytics, built for teams who want first-party visibility into their website traffic without third-party data sharing.
 
@@ -151,9 +151,9 @@ At its core, Nexlytics tracks visitor behavior through a lightweight JavaScript 
   alt="Dashboard"
 />
 
- Repository: [Nexlytics](https://github.com/roypa123/analytics)
+ Repository: [Nexlytics](https://github.com/roypa123/analytics) -->
 
- ### Aura Health — Hospital Management System
+ <!-- ### Aura Health — Hospital Management System
 
 Aura Health is a full-stack hospital management platform built to run the day-to-day operations of a multi-department clinical facility, from patient registration through billing and insurance claims. The backend is a Node.js/Express REST API backed by PostgreSQL (via Knex), with a React 19 + TypeScript single-page frontend styled with Tailwind and shadcn/ui components.
 
@@ -216,7 +216,7 @@ The result is a realistic, production-shaped reference implementation of hospita
 
 
 
-Repository: [Aura Health](https://github.com/roypa123/hospital)
+Repository: [Aura Health](https://github.com/roypa123/hospital) -->
 
 
 ### Weather App
