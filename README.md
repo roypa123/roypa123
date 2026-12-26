@@ -2,7 +2,7 @@
 
 **`Flutter & React Developer`**
 
-As a Flutter and React Developer, I specialize in building modern, responsive, and high-performance applications across mobile and web platforms. With a strong foundation in Dart, JavaScript, TypeScript, and component-based development, I enjoy transforming ideas into intuitive and engaging digital experiences.
+As a Flutter and React Developer, I specialize in building modern, responsive, and high-performance applications across mobile and web platforms. With a strong foundation in Dart, TypeScript, and component-based development, I enjoy transforming ideas into intuitive and engaging digital experiences.
 
 I am passionate about creating scalable, maintainable, and user-friendly applications using Flutter and React. I continuously explore modern technologies, frameworks, and best practices to stay ahead of the evolving development landscape.
 
@@ -15,6 +15,8 @@ A collaborative problem-solver by nature, I enjoy working with teams, exploring 
 
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://github.com/devicons/devicon/blob/master/icons/flutter/flutter-original.svg" />
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://github.com/devicons/devicon/blob/master/icons/dart/dart-original.svg" />
+<img align="left" alt="React" width="30px" style="padding-right:10px;" src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" />
+<img align="left" alt="TypeScript" width="30px" style="padding-right:10px;" src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" />
 
 
 <img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" />
